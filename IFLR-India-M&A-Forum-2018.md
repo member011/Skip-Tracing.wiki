@@ -9,3 +9,5 @@ Discuss the importance of the domestic M&A market and sector consolidation in In
 Learn more about trending M&A sectors including healthcare, technology, and e-commerce
 Understand how the Insolvency and Bankruptcy Code will affect M&A deal-making in the region
 Gain knowledge of FDI in single-brand retail
+
+For More: https://www.indianbarassociation.org/events/event/iflr-india-ma-forum-2018/
